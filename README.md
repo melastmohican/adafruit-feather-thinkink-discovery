@@ -259,6 +259,8 @@ both are flagged as unresolved in the relevant example rather than quietly corre
 | `ssd1677_gdeq0426t82_gray4_epd` | 4.26" 4-level grayscale | SSD1677 |
 | `ssd1677_gdeq0426t82_macpaint` | 4.26" Mono, 800x480 landscape: 640x480 MacPaint canvas plus 361 windowed `0xFC` partial updates (handwriting animation) | SSD1677 |
 | `ssd1680_gdem0213b74_gray4_epd` | 2.13" 4-level grayscale, 122x250 | SSD1680 |
+| `ssd1680_gdey0213b74_epd` | 2.13" Mono, 122x250, the newer `GDEY0213B74` glass (flex `FPC-A002`). Needs `epdsi` 0.10.4 or later; verified on this board, 3 Dec 2026: Full 2197 ms, Partial 766 ms | SSD1680 |
+| `ssd1680_gdey0213b74_gray4_epd` | 2.13" 4-level grayscale on the `GDEY0213B74`; verified on this board, 3 Dec 2026: four tones, 12573 ms per screen | SSD1680 |
 
 The three `_tri_epd` entries are full-parity companions to their base example (`ssd1680_gdey0266z90_epd`,
 `ssd1681_gdem0154z90_epd`, `uc8253_se0352n14_epd` — same phases, content, hardware) drawn entirely
@@ -322,6 +324,8 @@ cargo run --release --example ssd1685_gdey0266t90h_epd
 cargo run --release --example ssd1683_gdey042t81_epd
 cargo run --release --example ssd1683_gdey042t81_gray4_epdcargo run --release --example ssd1677_gdeq0426t82_gray4_epd
 cargo run --release --example ssd1680_gdem0213b74_gray4_epd
+cargo run --release --example ssd1680_gdey0213b74_epd
+cargo run --release --example ssd1680_gdey0213b74_gray4_epd
 ```
 
 ### 23. SSD1680 Partial-Refresh Bisect (`examples/epd_diag_partial.rs`)
