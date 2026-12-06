@@ -258,6 +258,9 @@ both are flagged as unresolved in the relevant example rather than quietly corre
 | `ssd1683_gdey042t81_gray4_epd` | 4.2" 4-level grayscale on the built-in waveform (`Gray4Otp`) | SSD1683 |
 | `ssd1677_gdeq0426t82_gray4_epd` | 4.26" 4-level grayscale | SSD1677 |
 | `ssd1677_gdeq0426t82_macpaint` | 4.26" Mono, 800x480 landscape: 640x480 MacPaint canvas plus 361 windowed `0xFC` partial updates (handwriting animation) | SSD1677 |
+| `uc8179_gdey075t7_epd` | 7.5" Mono, 800x480, a SeekInk HINK-T075A04 module through the `GDEY075T7` alias: ten labelled screens (full, fast, base map, partial, windowed partial). Needs `epdsi` 0.10.6 or later. Verified on this board, 5 Dec 2026: the panel's flex plugs into the ThinkInk ZIF as supplied. Measured: full 4.45 s, fast 2.4 s, windowed partial about 1.35 s | UC8179 |
+| `uc8179_gdey075t7_gray4_epd` | 7.5" 4-level grayscale on the built-in waveform (`Uc8179RefreshMode::Gray4`). Needs `epdsi` 0.10.6 or later. Verified on this board, 5 Dec 2026: four distinct grays in order | UC8179 |
+| `uc8179_gdey075t7_macpaint` | 7.5" Mono: 640x480 MacPaint canvas plus windowed partial updates, 5 points per update (73 updates at 853 ms each). Needs `epdsi` 0.10.6 or later. Verified on this board, 5 Dec 2026 | UC8179 |
 | `ssd1680_gdem0213b74_gray4_epd` | 2.13" 4-level grayscale, 122x250 | SSD1680 |
 | `ssd1680_gdey0213b74_epd` | 2.13" Mono, 122x250, the newer `GDEY0213B74` glass (flex `FPC-A002`). Needs `epdsi` 0.10.4 or later; verified on this board, 3 Dec 2026: Full 2197 ms, Partial 766 ms | SSD1680 |
 | `ssd1680_gdey0213b74_gray4_epd` | 2.13" 4-level grayscale on the `GDEY0213B74`; verified on this board, 3 Dec 2026: four tones, 12573 ms per screen | SSD1680 |
